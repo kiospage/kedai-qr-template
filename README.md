@@ -5,7 +5,7 @@ Template dan panduan resmi **Website Kedai QR** dari [KiosPage](https://kiospage
 ## Demo Langsung & Halaman Produk
 
 - **Demo Interaktif Kedai QR & Kasir POS:** [https://demo-kedai.kiospage.com](https://demo-kedai.kiospage.com)
-- **Halaman Produk KiosPage Kedai QRIS:** [https://kiospage.com/kedai-qris](https://kiospage.com/kedai-qris)
+- **Halaman Produk KiosPage Kedai QRIS:** [https://kiospage.com/demo-kedai](https://kiospage.com/demo-kedai)
 - **Panduan Cloudflare Pages:** [https://kiospage.pages.dev/website-kedai-qr](https://kiospage.pages.dev/website-kedai-qr)
 - **Panduan GitHub Pages:** [https://kiospage.github.io/kedai-qr-kasir.html](https://kiospage.github.io/kedai-qr-kasir.html)
 - **Katalog Hub Vercel:** [https://kiospage.vercel.app/](https://kiospage.vercel.app/)
